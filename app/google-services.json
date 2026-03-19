@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040307745108",
+    "project_id": "estsbevents",
+    "storage_bucket": "estsbevents.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040307745108:android:7b18845e55c7b7e37118c1",
+        "android_client_info": {
+          "package_name": "com.example.estsbevents"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI9PLaKslB8r2lxWqBgcjdLLkzC0sz4SQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
